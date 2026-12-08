@@ -1,0 +1,2 @@
+# StorageScope
+Harjoitusprojektin suunnitelma
